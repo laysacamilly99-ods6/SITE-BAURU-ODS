@@ -135,3 +135,22 @@ footer p:last-child { color: #c8e6f4; font-size: .93rem; }
     html { scroll-behavior: auto; }
     *, *::before, *::after { transition-duration: .01ms !important; }
 }
+.imagem-secao {
+    margin: 25px auto;
+    text-align: center;
+}
+
+.imagem-secao img {
+    width: 100%;
+    max-width: 850px;
+    height: auto;
+    border-radius: 12px;
+    display: block;
+    margin: auto;
+}
+
+.imagem-secao figcaption {
+    color: #64748b;
+    font-size: 13px;
+    margin-top: 8px;
+}
