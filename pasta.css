@@ -1,3 +1,156 @@
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #eaf4f8;
+    color: #263746;
+    margin: 0;
+    padding: 0;
+    line-height: 1.7;
+}
+
+/* CABEÇALHO */
+header {
+    background: linear-gradient(135deg, #075985, #168aad);
+    color: white;
+    text-align: center;
+    padding: 45px 20px;
+}
+
+header h1 {
+    font-size: 36px;
+    margin: 0 0 10px;
+}
+
+header p {
+    font-size: 17px;
+    margin: 0;
+}
+
+/* MENU */
+nav {
+    background-color: #064663;
+    padding: 16px;
+    text-align: center;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    display: inline-block;
+    margin: 5px 12px;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #a8e6f0;
+    text-decoration: underline;
+}
+
+/* CONTEÚDO */
+main {
+    width: 90%;
+    max-width: 1150px;
+    margin: 30px auto;
+}
+
+section {
+    background-color: white;
+    padding: 30px;
+    margin-bottom: 25px;
+    border-radius: 12px;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.07);
+    scroll-margin-top: 85px;
+}
+
+h2 {
+    color: #08749b;
+    border-bottom: 2px solid #b8e2ef;
+    padding-bottom: 10px;
+}
+
+h3 {
+    color: #075985;
+}
+
+p {
+    text-align: justify;
+}
+
+/* IMAGENS */
+.imagem-secao {
+    margin: 25px auto;
+    text-align: center;
+}
+
+.imagem-secao img {
+    width: 100%;
+    max-width: 850px;
+    height: auto;
+    display: block;
+    margin: auto;
+    border-radius: 12px;
+}
+
+.imagem-secao figcaption {
+    color: #64748b;
+    font-size: 13px;
+    margin-top: 8px;
+}
+
+/* ARTIGOS E LISTAS */
+article {
+    background-color: #f0f8fb;
+    padding: 18px;
+    margin: 15px 0;
+    border-left: 4px solid #168aad;
+    border-radius: 8px;
+}
+
+li {
+    margin-bottom: 8px;
+}
+
+/* RODAPÉ */
+footer {
+    background-color: #064663;
+    color: white;
+    text-align: center;
+    padding: 25px;
+}
+
+footer p {
+    text-align: center;
+}
+
+/* CELULARES */
+@media (max-width: 768px) {
+    header h1 {
+        font-size: 26px;
+    }
+
+    nav a {
+        display: block;
+        margin: 10px;
+    }
+
+    main {
+        width: 94%;
+    }
+
+    section {
+        padding: 20px;
+    }
+}
 section img {
     display: block;
     width: 100%;
